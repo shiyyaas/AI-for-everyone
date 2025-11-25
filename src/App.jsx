@@ -14,6 +14,7 @@ import {
   X,
   CheckCircle2
 } from 'lucide-react';
+import StorySection from './components/storysection';
 
 const App = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -145,49 +146,7 @@ const App = () => {
         </div>
       </section>
 
-      {/* Why Kerala Needs This (Grid) */}
-      <section id="vision" className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl font-bold text-slate-900 mb-4">Why Kerala needs AI literacy now?</h2>
-            <p className="text-slate-600 max-w-2xl mx-auto">
-              Building on Kerala's digital literacy legacy to model responsible AI for the world.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            <div className="p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-lg transition-shadow">
-              <div className="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mb-6">
-                <BookOpen className="text-blue-600 w-6 h-6" />
-              </div>
-              <h3 className="text-xl font-bold text-slate-900 mb-3">Literacy for All</h3>
-              <p className="text-slate-600 leading-relaxed">
-                Equitable AI education empowering every citizen. Reaching 1 Lakh learners in Phase 1 to position Kerala as a global model.
-              </p>
-            </div>
-
-            <div className="p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-lg transition-shadow">
-              <div className="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center mb-6">
-                <Lightbulb className="text-orange-600 w-6 h-6" />
-              </div>
-              <h3 className="text-xl font-bold text-slate-900 mb-3">Creators, Not Consumers</h3>
-              <p className="text-slate-600 leading-relaxed">
-                Enabling Keralites to innovate and build AI-driven solutions, moving beyond just passive usage of technology.
-              </p>
-            </div>
-
-            <div className="p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-lg transition-shadow">
-              <div className="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center mb-6">
-                <Heart className="text-emerald-600 w-6 h-6" />
-              </div>
-              <h3 className="text-xl font-bold text-slate-900 mb-3">Knowledge as Public Good</h3>
-              <p className="text-slate-600 leading-relaxed">
-                Open, grassroots-first, and multilingual. Every individual becomes both a learner and a teacher.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
+      <StorySection />
 
       {/* Target Audience (Tabs/Interactive) */}
       <section id="programs" className="py-20 bg-slate-50">
